@@ -1,7 +1,11 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>- Full Stack Web Development (MERN Stack)<br>- Data Analytics Projects<br>- Building real-world portfolio projects<br><br>👯 I’m looking to collaborate on<br>- Open Source Projects<br>- MERN Stack Applications<br>- Data Analytics & AI Projects<br><br>🤝 I’m looking for help with<br>- System Design<br>- Open Source Contributions<br>- Interview Preparation (DSA & Development)<br><br>🌱 I’m currently learning<br>- Data Structures & Algorithms (C++)<br>- Advanced React & Node.js<br>- SQL, Power BI & Python for Data Analytics<br>- AWS & Cloud Basics<br><br>💬 Ask me about<br>- HTML, CSS, JavaScript<br>- React.js<br>- Node.js & Express.js<br>- MongoDB<br>- SQL<br>- C++<br><br>⚡ Fun fact<br>- I love turning ideas into real-world projects and I'm always learning something new 🚀
+# About Me
 
-
+- Building Full Stack (MERN) & Data Analytics projects.
+- Learning DSA (C++), Advanced React, Node.js, SQL, Python, Power BI & AWS.
+- Open to collaborating on Open Source, MERN and AI/Data Analytics projects.
+- Seeking guidance in System Design, Open Source & Interview Preparation.
+- Ask me about HTML, CSS, JavaScript, React, Node.js, Express.js, MongoDB, SQL & C++.
+- I enjoy turning ideas into real-world applications and continuously learning new technologies.
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/kumar2915/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:deepaksep2915@gmail.com) 
 
